@@ -1,0 +1,11 @@
+/* Board.css */
+.board {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.board-row {
+  display: flex;
+  gap: 0.5rem;
+}

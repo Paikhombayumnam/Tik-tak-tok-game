@@ -1,0 +1,95 @@
+/* App.css */
+.app {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.gone-card {
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  padding: 2rem;
+  max-width: 600px;
+  width: 100%;
+}
+
+.game-header {
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+.game-title {
+  font-size: 2rem;
+  color: #333;
+  margin: 0;
+}
+
+.game-subtitle {
+  font-size: 1rem;
+  color: #666;
+}
+
+.game-main {
+  display: flex;
+  gap: 2rem;
+  justify-content: center;
+}
+
+.game-pannel {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.game-status {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+}
+
+.game-status-winner {
+  color: #28a745;
+  font-weight: bold;
+}
+
+.game-status-draw {
+  color: #ff9800;
+  font-weight: bold;
+}
+
+.game-reset {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.game-reset:hover {
+  background: #0056b3;
+}
+
+.game-meta {
+  margin-top: 1rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.badge {
+  display: inline-block;
+  background: #eee;
+  padding: 0.4rem 0.8rem;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.hint {
+  font-size: 0.9rem;
+  color: #888;
+}

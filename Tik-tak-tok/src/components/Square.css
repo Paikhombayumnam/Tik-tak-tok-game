@@ -1,0 +1,24 @@
+/* Square.css */
+.square {
+  width: 80px;
+  height: 80px;
+  background: #f9f9f9;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 2rem;
+  font-weight: bold;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.square:hover {
+  background: #e6f7ff;
+  border-color: #007bff;
+}
+
+.square--winning {
+  background: #28a745;
+  color: #fff;
+  border-color: #1e7e34;
+}
